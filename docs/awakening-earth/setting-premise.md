@@ -109,6 +109,12 @@ Because magic tends toward movement, life, and chaos, sufficiently active or con
 
 Or, less formally: monsters can arise **spawntaneously**.
 
+### Universal Aggression
+
+**All monsters are inherently aggressive, especially toward humans.** This is universal, not a species-specific behavioral tendency or merely a common response to provocation. Monsters are not simply exotic wildlife occupying ecological niches. Their aggression is a fundamental reason planetary Awakening poses such a significant threat to civilization.
+
+Distinguish monsters from ordinary animals and other magical organisms: supernatural traits alone do not make an organism a monster. Injury, restraint, incapacity, lack of awareness, or an established supernatural intervention may prevent or alter aggressive behavior, but naturally docile monsters do not exist. Do not portray an unrestrained monster that is aware of nearby humans as peacefully indifferent without an established reason. A power that explicitly changes a monster's behavior may override its inherent aggression within that power's established limits.
+
 ### Growth
 
 Monsters can become more dangerous the longer they survive. This phenomenon is observable by humans and contributes to the urgency of dealing with local monster populations before they become substantially harder to manage.
@@ -198,6 +204,7 @@ People broadly understand that:
 - magical objects and materials exist;
 - monsters normally disintegrate after death and can resolve into valuable magical loot;
 - preserving a monster's body prevents that normal loot manifestation;
+- monsters are inherently aggressive, especially toward humans;
 - monsters can grow substantially stronger if they survive long enough;
 - and the frequency of both awakenings and monster incidents is increasing.
 
@@ -254,6 +261,7 @@ The setting must maintain a strict distinction between objective truth and what 
 - Magic is effective against magic.
 - Mundane projectiles do not normally retain an awakener's ambient reinforcement at range.
 - Monsters normally disintegrate into magical loot when killed.
+- Monsters are inherently aggressive, especially toward humans.
 - Monsters can become stronger over time.
 - Awakenings and supernatural incidents are becoming more common.
 
@@ -276,7 +284,7 @@ New supernatural content must remain compatible with the following foundational 
 3. Magic tends toward movement, life, change, and chaos.
 4. Sentient minds and souls can impose structure on magic.
 5. Humans manifest unusually individualized power sets.
-6. Monsters may be transformed Earth life or arise spontaneously from magical activity.
+6. Monsters may be transformed Earth life or arise spontaneously from magical activity. All monsters are inherently aggressive, especially toward humans; magical organisms that are not monsters need not share this behavior.
 7. Gates are naturally forming spatial structures produced by the same fundamental magic, commonly opening into temporary pocket environments.
 8. Magical things resist nonmagical force.
 9. Humanity does not know the extraterrestrial cause of the Awakening.
