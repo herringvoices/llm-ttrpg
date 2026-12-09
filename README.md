@@ -63,6 +63,7 @@ See:
 - [Narration and presentation](docs/narration-presentation.md)
 - [Character and creature mechanical generation](docs/character-creature-mechanical-generation.md)
 - [Awakening Earth setting premise](docs/awakening-earth/setting-premise.md)
+- [Awakening Earth novel edition — canon and magical mechanics](docs/awakening-earth/novel-edition.md)
 - [Awakening Earth institutions, economy, and society](docs/awakening-earth/institutions-economy-society.md)
 - [Awakening Earth starting region generation](docs/awakening-earth/starting-region-generation.md)
 - [Awakening Earth reference-game integration](docs/awakening-earth/reference-game-integration.md)
