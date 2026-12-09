@@ -3,6 +3,8 @@
 **Status:** Canonical design source for Issue #23 — Setting & World Premise  
 **Scope:** Foundational setting truth for the *Awakening Earth* setting package. This document defines the reality underlying the setting, not the mechanics used to implement it.
 
+> **Novel continuity:** See [Awakening Earth — Novel Edition](novel-edition.md) for the adopted year-two setting, universal System, Earth-specific genre shift, year-five extraterrestrial check-in, and magical cost/anchoring framework. That edition takes precedence for novel development; this document remains the reference-game baseline.
+
 ## Core Premise
 
 A few months before the default campaign begins, Earth became a magical world.
